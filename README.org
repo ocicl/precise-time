@@ -4,6 +4,6 @@ Precise time measurements
 
 |---------+--------------------------------------------------|
 | source  | git:https://codeberg.org/shinmera/precise-time.git |
-| commit  | 93ea6ae                                          |
+| commit  | 8d13d69                                          |
 | systems | precise-time                                     |
 |---------+--------------------------------------------------| 
